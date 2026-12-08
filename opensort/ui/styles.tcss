@@ -1,0 +1,129 @@
+
+Screen {
+    background: #1a1b26;
+    color: #c0caf5;
+}
+
+Header {
+    background: #24283b;
+    color: #7aa2f7;
+}
+
+Footer {
+    background: #24283b;
+    color: #a9b1d6;
+}
+
+#metrics {
+    height: 3;
+    padding: 1 2;
+    background: #24283b;
+    color: #9ece6a;
+}
+
+#workspace {
+    height: 1fr;
+    padding: 1;
+}
+
+#sidebar {
+    width: 29;
+    height: 100%;
+    border: round #414868;
+    background: #24283b;
+    padding: 1;
+    margin-right: 1;
+}
+
+#menu {
+    height: 1fr;
+    border: none;
+    background: #24283b;
+    color: #c0caf5;
+}
+
+#menu > .option-list--option-highlighted {
+    background: #33467c;
+    color: #c0caf5;
+}
+
+#main-panel {
+    width: 1fr;
+    height: 100%;
+    border: round #414868;
+    padding: 1;
+}
+
+.section-title {
+    height: 2;
+    color: #7aa2f7;
+    text-style: bold;
+}
+
+Input {
+    background: #24283b;
+    color: #c0caf5;
+    border: round #414868;
+    margin-bottom: 1;
+}
+
+Input:focus {
+    border: round #7aa2f7;
+}
+
+Button {
+    background: #33467c;
+    color: #c0caf5;
+    margin-bottom: 1;
+}
+
+Button:focus {
+    background: #7aa2f7;
+    color: #1a1b26;
+}
+
+#results {
+    height: 1fr;
+    border: round #414868;
+    background: #16161e;
+    color: #c0caf5;
+    padding: 0 1;
+}
+
+#status {
+    height: 2;
+    color: #9ece6a;
+}
+
+#mode {
+    height: 2;
+    color: #9ece6a;
+}
+
+#open-sort-inspector,
+#open-config-editor {
+    width: 100%;
+    height: 3;
+    margin: 0 0 1 0;
+    background: #33467c;
+    color: #c0caf5;
+}
+
+#open-sort-inspector:focus,
+#open-config-editor:focus {
+    background: #7aa2f7;
+    color: #1a1b26;
+}
+
+#open-undo-inspector {
+    width: 100%;
+    height: 3;
+    margin: 0 0 1 0;
+    background: #33467c;
+    color: #c0caf5;
+}
+
+#open-undo-inspector:focus {
+    background: #7aa2f7;
+    color: #1a1b26;
+}

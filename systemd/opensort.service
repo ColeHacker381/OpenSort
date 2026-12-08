@@ -1,0 +1,19 @@
+[Unit]
+Description=OpenSort automatic download organization
+
+[Service]
+Type=oneshot
+
+WorkingDirectory=%h/Projects/Utilities/OpenSort
+
+ExecStart=%h/Projects/Utilities/OpenSort/.venv/bin/python -m opensort watch --config %h/Projects/Utilities/OpenSort/config/local.json
+
+Nice=10
+IOSchedulingClass=idle
+
+NoNewPrivileges=true
+
+TimeoutStartSec=300
+
+StandardOutput=journal
+StandardError=journal

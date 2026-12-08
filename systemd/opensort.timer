@@ -1,0 +1,11 @@
+[Unit]
+Description=Run OpenSort every five minutes
+
+[Timer]
+OnStartupSec=2min
+OnUnitActiveSec=5min
+AccuracySec=15s
+Unit=opensort.service
+
+[Install]
+WantedBy=timers.target

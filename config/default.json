@@ -1,0 +1,76 @@
+
+{
+    "version": 1,
+    "source": "~/Downloads",
+    "settings": {
+        "dry_run": true,
+        "recursive": false,
+        "minimum_file_age_seconds": 120,
+        "ignore_hidden": true,
+        "ignore_symlinks": true,
+        "ignore_empty_files": true,
+        "overwrite": false,
+        "automatic_deletion": false
+    },
+    "ignored_extensions": [
+        ".crdownload",
+        ".part",
+        ".partial",
+        ".tmp",
+        ".download"
+    ],
+    "categories": {
+        "Documents": [
+            ".pdf", ".doc", ".docx", ".txt",
+            ".rtf", ".odt", ".ppt", ".pptx",
+            ".odp", ".epub"
+        ],
+        "Images": [
+            ".png", ".jpg", ".jpeg", ".gif",
+            ".webp", ".svg", ".bmp", ".heic",
+            ".tiff"
+        ],
+        "Installers": [
+            ".rpm", ".deb", ".appimage",
+            ".iso", ".msi", ".exe", ".apk",
+            ".dmg", ".pkg"
+        ],
+        "Archives": [
+            ".zip", ".7z", ".rar", ".tar",
+            ".gz", ".xz", ".bz2",
+            ".tar.gz", ".tar.xz", ".tar.bz2"
+        ],
+        "Media": [
+            ".mp4", ".mov", ".mkv", ".webm",
+            ".avi", ".mp3", ".wav", ".flac",
+            ".aac", ".ogg", ".m4a"
+        ],
+        "Models": [
+            ".stl", ".step", ".stp", ".3mf",
+            ".obj", ".gcode", ".f3d", ".blend",
+            ".scad"
+        ],
+        "Firmware": [
+            ".bin", ".hex", ".elf",
+            ".uf2", ".dfu"
+        ],
+        "Data": [
+            ".csv", ".xlsx", ".xls", ".ods",
+            ".json", ".parquet", ".db",
+            ".sqlite", ".npy", ".npz"
+        ],
+        "Code": [
+            ".py", ".c", ".cpp", ".h",
+            ".hpp", ".rs", ".js", ".ts",
+            ".java", ".sv", ".v", ".sh",
+            ".ino", ".ipynb", ".md",
+            ".yaml", ".yml", ".toml"
+        ],
+        "Fonts": [
+            ".ttf", ".otf", ".woff",
+            ".woff2"
+        ]
+    },
+    "contextual_rules": [],
+    "fallback": "Review"
+}
